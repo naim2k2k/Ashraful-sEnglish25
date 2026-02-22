@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashraful's Job Portal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1c40f; /* Bright background color */
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header .container {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .exam-section {
+            padding: 30px;
+            background-color: white;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .exam-section h2 {
+            color: #2c3e50;
+        }
+
+        .exam-section ul {
+            list-style-type: none;
+        }
+
+        .exam-section ul li {
+            margin: 10px 0;
+        }
+
+        .exam-section ul li a {
+            color: #3498db;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        .exam-section ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .social-links, .help-center {
+            padding: 30px;
+            background-color: white;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .social-links h2, .help-center h2 {
+            color: #2c3e50;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        /* Marquee effect for the moving text */
+        .marquee {
+            font-size: 24px;
+            color: #e74c3c;
+            white-space: nowrap;
+            overflow: hidden;
+            box-sizing: border-box;
+            animation: moveText 10s linear infinite;
+        }
+
+        @keyframes moveText {
+            0% {
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Ashraful's Job Portal</h1>
+            <nav>
+                <ul>
+                    <li><a href="#section1">16-20 Grade Jobs</a></li>
+                    <li><a href="#section2">9-15 Grade Jobs</a></li>
+                    <li><a href="#section3">BCS Jobs</a></li>
+                    <li><a href="#social">Social Links</a></li>
+                    <li><a href="#help">Help Center</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Marquee Text: Moving "Reach Your Ultimate Goal" -->
+    <div class="marquee">
+        Reach Your Ultimate Goal
+    </div>
+
+    <!-- Section for 16-20 Grade Jobs -->
+    <section id="section1" class="exam-section">
+        <h2>16-20 Grade Jobs</h2>
+        <ul>
+            <!-- 25 Exam Links for 16-20 Grade Jobs -->
+            <li><a href="https://forms.gle/nCQqaX19itJTJF9w5" target="_blank">Exam-01-(noun)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-02-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-03-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-04-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-05-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-06-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-07-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-08-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-09-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-10-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-11-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-12-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-13-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-14-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-15-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-16-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-17-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-18-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-19-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-20-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-21-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-22-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-23-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-24-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-25-(Topic Name)</a></li>
+        </ul>
+    </section>
+
+    <!-- Section for BCS Jobs -->
+    <section id="section3" class="exam-section">
+        <h2>BCS Jobs</h2>
+        <ul>
+            <!-- 50 Exam Links for BCS Jobs -->
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-01-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-02-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-03-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-04-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-05-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-06-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-07-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-08-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-09-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-10-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link"
+              <li><a href="https://forms.gle/blank-link" target="_blank">Exam-11-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-12-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-13-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-14-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-15-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-16-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-17-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-18-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-19-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-20-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-21-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-22-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-23-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-24-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-25-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-26-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-27-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-28-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-29-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-30-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-31-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-32-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-33-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-34-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-35-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-36-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-37-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-38-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-39-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-40-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-41-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-42-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-43-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-44-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-45-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-46-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-47-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-48-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-49-(Topic Name)</a></li>
+            <li><a href="https://forms.gle/blank-link" target="_blank">Exam-50-(Topic Name)</a></li>
+        </ul>
+    </section>
+
+    <!-- Social Links Section -->
+    <section id="social" class="social-links">
+        <h2>Follow Us</h2>
+        <ul>
+            <li><a href="https://youtube.com/@mrnayeem6721?si=AuJIkTU-BKDuPyHG" target="_blank">YouTube</a></li>
+            <li><a href="https://facebook.com/groups/935420392470486/" target="_blank">Facebook</a></li>
+        </ul>
+    </section>
+
+    <!-- Help Center Section -->
+    <section id="help" class="help-center">
+        <h2>Help Center</h2>
+        <p>If you need help, feel free to contact us:</p>
+        <p>Email: <a href="mailto:ashrafulsenglish67@gmail.com">ashrafulsenglish67@gmail.com</a></p>
+        <p>Phone: <a href="tel:+8801872042741">01872042741</a></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Ashraful's Job Portal</p>
+    </footer>
+
+</body>
+</html>
